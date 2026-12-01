@@ -1,0 +1,111 @@
+
+.project-cardd {
+  background-color: #112240;
+  border: 1px solid #1d2d50;
+  border-radius: 6px;
+  padding: 32px;
+  max-w: 384px;
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+
+
+
+
+.card-icons-row {
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* margin-bottom: 10px; */
+    position: relative;
+    bottom: 33px;
+}
+
+
+.folder-icon {
+  width: 35px;
+  height: 35px;
+  color: #64ffda; 
+}
+
+
+.action-links {
+  display: flex;
+    gap: 16px;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.action-icon {
+  width: 24px;
+  height: 24px;
+  color: #ccd6f6;
+  transition: color 0.2s ease;
+}
+
+.action-icon:hover {
+  color: #64ffda;
+}
+
+/* Typography styles */
+.project-titlle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ccd6f6;
+  margin-bottom: 8px;
+    position: relative;
+  z-index: 10;
+  cursor: pointer;
+  
+
+}
+.project-cardd {
+  transition: transform 0.3s ease;
+}
+
+.project-cardd:hover {
+  transform: translateY(-7px);
+}
+
+.project-cardd:hover .project-titlle {
+  color: #64ffda;
+}
+
+
+
+
+
+
+
+
+
+.project-descriptioon {
+    color: #8892b0;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-bottom: 19px;
+    font-weight: 400;
+    position: relative;
+    right: 9px;
+    text-align: left;
+}
+
+
+.tech-stack-row {
+     display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: auto;
+    margin-left: 2px;
+}
+
+.tech-tag {
+      font-family: monospace;
+    font-size: 10px;
+    color: #8892b0;
+}

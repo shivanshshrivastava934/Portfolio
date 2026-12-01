@@ -1,0 +1,131 @@
+.about-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px;
+    position: relative;
+    top: 39.50rem;
+    left: 13.5rem;
+}
+
+.numbered-heading {
+  display: flex;
+  align-items: center;
+  position: relative;
+  
+  width: 100%;
+  font-size: 32px;
+  color: #ccd6f6;
+}
+
+.section-num {
+  color: #64ffda;
+  font-family: monospace;
+  font-size: 24px;
+  margin-right: 10px;
+}
+p {
+    font-size: 20px;
+    font-family: sans-serif;
+    color: #8892b0;
+    padding: 9px;
+    
+}
+
+
+.numbered-heading::after {
+  content: "";
+  display: block;
+  position: relative;
+  width: 300px;
+  height: 1px;
+  margin-left: 20px;
+  background-color: #233554;
+}
+
+.about-inner {
+     display: flex;
+    /* grid-template-columns: 3fr 2fr; */
+    gap: 50px;
+}
+
+.about-text {
+  color: #8892b0;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+
+.about-pic {
+  position: relative;
+  max-width: 300px;
+}
+
+.about-pic .wrapper {
+  background-color: #64ffda; 
+  border-radius: 4px;
+  position: relative;
+}
+
+.about-pic .img {
+  width: 100%;
+  border-radius: 4px;
+  mix-blend-mode: multiply; 
+  filter: grayscale(100%) contrast(1);
+  transition: all 0.25s ease;
+}
+
+
+.about-pic .wrapper::after {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: 2px solid #64ffda;
+  top: 20px;
+  left: 20px;
+  z-index: -1;
+  border-radius: 4px;
+  transition: all 0.25s ease;
+}
+
+
+.about-pic .wrapper:hover .img {
+  mix-blend-mode: normal;
+  filter: none;
+}
+
+.about-pic .wrapper:hover::after {
+  top: 15px;
+  left: 15px;
+}
+.agency{
+  color:#64ffda;
+  cursor:pointer;
+}
+.tech-container {
+  display: flex;
+  gap: 60px; 
+}
+
+.tech-list{
+  list-style:none;
+  padding:0;
+}
+.tech-list li{
+     position: relative;
+    padding-left: 21px;
+    font-family: sans-serif;
+    color: #8892b0;
+    font-size: 16px;
+
+}
+.tech-list li::before {
+  content: "▹";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #64ffda; /* Teal accent color */
+  font-size: 14px;
+}
